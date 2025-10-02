@@ -7,12 +7,10 @@ int main(void)
     printf("type a integer number: ");
     scanf("%d", &num);
     
-    if (num > 0)
-           printf("num is positive number\n");
-    else if (num < 0)
-           printf("num is negative number\n");
+    if (num >= 0)
+           printf("절댓값은 %d 입니다.\n", num);
     else
-         printf("num is 0\n");
+           printf("절댓값은 %d 입니다.\n", -num);
     
 
   system("PAUSE");	

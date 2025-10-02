@@ -3,23 +3,25 @@
 
 int main(void)
 {
-    int x, y;
-    char op;  
-    int result;
-  
-    printf("enter the calculation: ");
-    scanf("%d""%c""%d", &x,&op,&y);
+    int answer = 59;
+    int num;
+    int t = 0;
+
+    do{  
+        printf("Guess a number: ");
+        scanf("%d", &num);
+        
+        if (num > answer)
+            printf("high!\n");
+        else if (num < answer)
+            printf("low!\n");
+       
+       t = t + 1;
+
+    } while(num != answer);
+
+    printf("Congratulations!, trials:%d\n", t); 
     
-    if (op == '+')
-       result = x+y;
-    else if(op == '-')
-       result = x-y;
-    else if(op == '*')
-         result = x*y;
-    else if(op == '/')
-         result = x/y;
-         
-    printf("= %i\n", result);
 
   system("PAUSE");	
   return 0;

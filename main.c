@@ -3,16 +3,23 @@
 
 int main(void)
 {
-    int i;
-    int x;
-    int sum = 0;  
+    int x, y;
+    char op;  
+    int result;
+  
+    printf("enter the calculation: ");
+    scanf("%d""%c""%d", &x,&op,&y);
     
-    printf("input a integer: ");
-    scanf("%d", &x);
-    for(i=1; i <= x ; i++)
-             sum = sum + i;
-
-  printf("The result is %d.\n", sum);
+    if (op == '+')
+       result = x+y;
+    else if(op == '-')
+       result = x-y;
+    else if(op == '*')
+         result = x*y;
+    else if(op == '/')
+         result = x/y;
+         
+    printf("= %i\n", result);
 
   system("PAUSE");	
   return 0;

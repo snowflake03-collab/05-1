@@ -3,15 +3,16 @@
 
 int main(void)
 {
-    int num;  
-    printf("type a integer number: ");
-    scanf("%d", &num);
+    int i;
+    int x;
+    int sum = 0;  
     
-    if (num >= 0)
-           printf("절댓값은 %d 입니다.\n", num);
-    else
-           printf("절댓값은 %d 입니다.\n", -num);
-    
+    printf("input a integer: ");
+    scanf("%d", &x);
+    for(i=1; i <= x ; i++)
+             sum = sum + i;
+
+  printf("The result is %d.\n", sum);
 
   system("PAUSE");	
   return 0;
